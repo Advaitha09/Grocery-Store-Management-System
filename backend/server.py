@@ -1,10 +1,8 @@
 from flask import Flask, request, jsonify
 from sql_connection import get_sql_connection
-import mysql.connector
 import json
 
-import products_dao
-import order_dao
+from backend import order_dao, products_dao
 import uom_dao
 
 app = Flask(__name__)
